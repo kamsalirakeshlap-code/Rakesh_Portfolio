@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page app fallback (also makes missing-file checks behave predictably)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
